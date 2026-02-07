@@ -6,12 +6,12 @@
 #include <time.h>
 
 #define WIFI_SSID       "UW MPSK"
-#define WIFI_PASSWORD   "KdFMVnineAnDktPU"
-#define API_KEY         "AIzaSyCiPzS52jFqS9WL0AAp8LSeEvB1cOuSkKM"
+#define WIFI_PASSWORD   "Password"
+#define API_KEY         "API_KEY"
 #define DATABASE_URL    "https://techin514-final-suhyun-default-rtdb.firebaseio.com/"
 
 #define USER_EMAIL      "junction2@uw.edu"
-#define USER_PASSWORD   "121300"
+#define USER_PASSWORD   "Password"
 
 static const char* PATH_DISTANCE = "/ultrasonic/distance_cm";
 static const char* PATH_TS_MS    = "/ultrasonic/ts_ms";
